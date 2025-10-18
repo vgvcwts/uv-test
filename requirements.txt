@@ -1,0 +1,6 @@
+boto3
+chromadb
+docx2txt
+langchain-community==0.0.33
+langchain-text-splitters==0.0.1
+pillow
